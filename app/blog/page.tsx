@@ -7,7 +7,7 @@ import { getAllBlogPosts } from "@/lib/blog";
 import { SITE_URL } from "@/lib/constants";
 
 export const metadata = createMetadata({
-  title: "Blog | South Asia Reports",
+  title: "South Asia Asylum Evidence Blog | South Asia Reports",
   description:
     "Articles for immigration counsel on South Asia country expert evidence, Upper Tribunal guidance, and instructing country experts.",
   path: "/blog",

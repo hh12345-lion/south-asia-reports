@@ -1,4 +1,5 @@
 ---
+seoTitle: "When a South Asia Expert Report Needs Updating"
 title: "When Should a South Asia Country Expert Update an Existing Expert Report"
 description: "When solicitors should consider updating a South Asia country expert report—changed country conditions, new sources, appellant circumstances, and when a new report is more appropriate."
 date: "2026-10-01"

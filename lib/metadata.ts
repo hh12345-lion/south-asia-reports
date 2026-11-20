@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { fitDescription, fitTitle } from "@/lib/fit";
 import { SITE_URL } from "./constants";
 import { normalizeSeoDescription, normalizeSeoTitle } from "./seo/meta";
 
@@ -25,8 +26,11 @@ export function createMetadata({
   follow?: boolean;
 }): Metadata {
   const url = `${SITE_URL}${path}`;
-  const seoTitle = normalizeSeoTitle(title);
-  const seoDescription = normalizeSeoDescription(description);
+  // Shortened at a natural break instead of cut with "…". Previously:
+  // const seoTitle = normalizeSeoTitle(title);
+  // const seoDescription = normalizeSeoDescription(description);
+  const seoTitle = fitTitle(title);
+  const seoDescription = fitDescription(description);
   return {
     title: { absolute: seoTitle },
     description: seoDescription,
