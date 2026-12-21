@@ -1,3 +1,4 @@
+// 2026-12-21: Sri Lanka country guidance citation corrected. Previously cited as "KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245"; the reported case is KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC), promulgated 27 May 2021.
 import type { FAQ } from "@/lib/schema";
 
 export type ServicePhase = {
@@ -101,9 +102,9 @@ export const services: Service[] = [
       "KK [2021] framework analysis, Tamil/LTTE association reports, and diaspora activity risk assessment for tribunals.",
     metaTitle: "Sri Lanka Country Expert Reports | Tamil & LTTE Association",
     metaDescription:
-      "Sri Lanka country expert reports for tribunals. KK [2021] UKUT 245 country guidance, Tamil persecution, LTTE associations, and diaspora activism risk.",
+      "Sri Lanka country expert reports for tribunals. KK [2021] UKUT 130 country guidance, Tamil persecution, LTTE associations, and diaspora activism risk.",
     content: [
-      "Sri Lanka country expert reports apply the KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245 framework to assess Tamil persecution, LTTE associations, diaspora activism risk, and political opposition profiles.",
+      "Sri Lanka country expert reports apply the KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC) framework to assess Tamil persecution, LTTE associations, diaspora activism risk, and political opposition profiles.",
       "Reports assess whether the appellant's specific profile creates a real risk on return, including those with actual or imputed LTTE associations, high-profile diaspora activists, or those who have given evidence against the Sri Lankan government.",
     ],
     relatedHref: "/countries/sri-lanka",
@@ -116,7 +117,7 @@ export const services: Service[] = [
       {
         question: "What is the KK country guidance on Sri Lanka?",
         answer:
-          "KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245 established that Tamil asylum seekers with certain profiles face real risk on return, particularly those with LTTE associations, diaspora activists, or those who gave evidence against the government.",
+          "KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC) established that Tamil asylum seekers with certain profiles face real risk on return, particularly those with LTTE associations, diaspora activists, or those who gave evidence against the government.",
       },
       {
         question: "Does diaspora Tamil activism create risk on return?",

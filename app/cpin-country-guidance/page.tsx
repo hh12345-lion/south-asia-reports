@@ -1,3 +1,4 @@
+// 2026-12-21: Sri Lanka country guidance citation corrected. Previously cited as "KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245"; the reported case is KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC), promulgated 27 May 2021.
 import Link from "next/link";
 import { PageShell } from "@/components/layout/PageShell";
 import { FAQSection } from "@/components/ui/FAQSection";
@@ -22,7 +23,7 @@ const cpinFaqs = [
   {
     question: "Which of the five countries has country guidance?",
     answer:
-      "Only Sri Lanka, through KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245. Appeals for Bangladesh, India, Nepal and Bhutan are decided without a guidance case, so the country report is often the main evidence on conditions.",
+      "Only Sri Lanka, through KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC). Appeals for Bangladesh, India, Nepal and Bhutan are decided without a guidance case, so the country report is often the main evidence on conditions.",
   },
   {
     question: "How does a report respond to a CPIN?",

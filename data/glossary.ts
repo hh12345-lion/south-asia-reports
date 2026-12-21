@@ -1,3 +1,4 @@
+// 2026-12-21: Sri Lanka country guidance citation corrected. Previously cited as "KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245"; the reported case is KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC), promulgated 27 May 2021.
 export type GlossaryTerm = {
   term: string;
   slug: string;
@@ -84,10 +85,11 @@ export const glossaryTerms: GlossaryTerm[] = [
       "The movement for a separate Sikh state in Punjab. Reports on Sikh appellants assess the risk from actual or perceived Khalistan links, including activity in the UK.",
   },
   {
-    term: "KK and Others [2021]",
+    // Previous term: "KK and Others [2021]" (slug kept so existing links still work)
+    term: "KK and RS [2021]",
     slug: "kk-and-others-2021",
     definition:
-      "KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245, the country guidance for Tamil appellants. Sri Lanka reports are structured around its risk categories, including LTTE links, prominent diaspora activism and giving evidence against the state.",
+      "KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC), the country guidance for Tamil appellants. Sri Lanka reports are structured around its risk categories, including LTTE links, prominent diaspora activism and giving evidence against the state.",
   },
   {
     term: "Letter of instruction",

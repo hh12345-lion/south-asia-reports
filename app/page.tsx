@@ -2,16 +2,19 @@ import Link from "next/link";
 import Image from "next/image";
 import { ContactForm } from "@/components/forms/ContactForm";
 import { JsonLd } from "@/components/ui/JsonLd";
-import { homepageGraph, websiteSchema } from "@/lib/schema";
+import { FAQSection } from "@/components/ui/FAQSection";
+import { faqSchema, homepageGraph, websiteSchema } from "@/lib/schema";
 import { countries } from "@/data/countries";
 import { PRIMARY_CTA } from "@/lib/constants";
 import { createMetadata } from "@/lib/metadata";
 import deltaPlate from "@/public/images/almanac-plate-delta.webp";
 
 export const metadata = createMetadata({
-  title: "South Asia Expert Reports | Country Condition Reports",
+  // Previous title: "South Asia Expert Reports | Country Condition Reports"
+  title: "South Asia Country Expert Reports for Asylum Appeals",
+  // Previous description: "South Asia expert reports for asylum appeals: Bangladesh, India, Sri Lanka, Nepal, and Bhutan. FTT/UT tribunals, CPINs, and Legal Aid."
   description:
-    "South Asia expert reports for asylum appeals: Bangladesh, India, Sri Lanka, Nepal, and Bhutan. FTT/UT tribunals, CPINs, and Legal Aid.",
+    "Country expert reports for asylum appeals involving Bangladesh, India, Sri Lanka, Nepal and Bhutan: independent evidence for the First-tier and Upper Tribunal.",
   path: "/",
 });
 
@@ -27,6 +30,25 @@ const canDo = [
   "Test internal relocation on the facts, not as a map exercise.",
 ];
 
+// Added 2026-12-21
+const homeFaqs = [
+  {
+    question: "What is a country expert report in an asylum appeal?",
+    answer:
+      "Independent written evidence on conditions in the appellant's country, prepared for the tribunal. It applies the country evidence to the appellant's profile and home area and answers the points in the refusal letter. The expert's duty is to the tribunal, not to the party paying.",
+  },
+  {
+    question: "Which countries do you cover?",
+    answer:
+      "Bangladesh, India, Sri Lanka, Nepal and Bhutan, including political, religious minority, caste, ethnic, sexual orientation and gender-based claims, and questions of internal relocation and risk on return.",
+  },
+  {
+    question: "Who instructs a country expert report?",
+    answer:
+      "Usually the appellant's solicitor or counsel, either privately funded or with prior authority from the Legal Aid Agency. Send the refusal letter, the appellant's statement, the questions for the expert and the hearing date.",
+  },
+];
+
 const cannotDo = [
   "Decide credibility. That is for the judge.",
   "Advise on the law of the forum, or write to a conclusion supplied in the papers.",
@@ -35,7 +57,7 @@ const cannotDo = [
 export default function HomePage() {
   return (
     <>
-      <JsonLd data={[homepageGraph(), websiteSchema()]} />
+      <JsonLd data={[homepageGraph(), websiteSchema(), faqSchema(homeFaqs)]} />
 
       <main id="main">
         <section className="border-b border-rule">
@@ -46,8 +68,9 @@ export default function HomePage() {
                 Country evidence for South Asian appeals
               </h1>
               <p className="measure mt-5 text-[17px] leading-relaxed text-body">
+                {/* Previous: "Four of these five countries have no current designated country guidance — the CPIN stands unless something answers it." (older country guidance exists for some issues, e.g. India) */}
                 Independent reports on Bangladesh, India, Sri Lanka, Nepal and Bhutan, written for
-                counsel. Four of these five countries have no current designated country guidance —
+                counsel. For most of these countries there is little or no current country guidance —
                 the CPIN stands unless something answers it.
               </p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -130,6 +153,39 @@ export default function HomePage() {
               ))}
             </ul>
           </div>
+        </section>
+
+        {/* Added 2026-12-21 */}
+        <section className="border-b border-rule px-4 py-12 sm:px-6 sm:py-16 lg:px-10">
+          <span className="kicker">Country expert reports</span>
+          <h2 className="mt-3 font-display text-[1.7rem] text-ink">What a country expert report is for</h2>
+          <div className="measure mt-5 space-y-4 text-[16px] leading-relaxed text-body">
+            <p>
+              In an asylum appeal the tribunal has to decide what would happen to the appellant if they were returned.
+              The Home Office relies on its Country Policy and Information Notes and, where one exists, on country
+              guidance from the Upper Tribunal. A country expert report gives the tribunal independent, sourced
+              evidence on the conditions that matter for this appellant: their political or religious profile, their
+              ethnicity or caste, their home district, and what has changed since the published material was written.
+            </p>
+            <p>
+              We prepare reports on{" "}
+              <Link href="/countries/bangladesh" className="text-ochre hover:underline">Bangladesh</Link>,{" "}
+              <Link href="/countries/india" className="text-ochre hover:underline">India</Link>,{" "}
+              <Link href="/countries/sri-lanka" className="text-ochre hover:underline">Sri Lanka</Link>,{" "}
+              <Link href="/countries/nepal" className="text-ochre hover:underline">Nepal</Link> and{" "}
+              <Link href="/countries/bhutan" className="text-ochre hover:underline">Bhutan</Link>. Typical
+              instructions involve party-political risk in Bangladesh since August 2024, religious minorities and
+              internal relocation in India, Tamil and diaspora activity under the Sri Lanka country guidance, caste
+              and ethnic claims in Nepal, and the citizenship of Nepali-speaking Lhotshampa from southern Bhutan.
+            </p>
+            <p>
+              Each report answers the questions in the instructions, cites its sources, separates fact from opinion,
+              and says plainly where the evidence is thin. It does not decide credibility or argue the case: that is
+              for the judge and for counsel.{" "}
+              <Link href="/how-to-instruct" className="text-ochre hover:underline">How to instruct a report</Link>.
+            </p>
+          </div>
+          <FAQSection faqs={homeFaqs} title="Country Expert Reports: Frequently Asked Questions" />
         </section>
 
         <section id="lodge" className="scroll-mt-24 px-4 py-12 sm:px-6 sm:py-16 lg:px-10">

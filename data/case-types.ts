@@ -1,3 +1,4 @@
+// 2026-12-21: Sri Lanka country guidance citation corrected. Previously cited as "KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245"; the reported case is KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC), promulgated 27 May 2021.
 import type { FAQ } from "@/lib/schema";
 
 export type CaseType = {
@@ -40,7 +41,7 @@ export const caseTypes: CaseType[] = [
     h1: "Country Reports for Upper Tribunal Appeals",
     content: [
       "At the Upper Tribunal the report is usually needed once an error of law has been found and the appeal is to be remade, or where updated evidence is admitted. Its scope follows the grounds: it addresses the country issues the First-tier decision got wrong and brings the evidence up to date.",
-      "For Tamil appellants the report applies KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245 to the appellant's profile and explains any evidence suggesting the risk categories should be read in a particular way.",
+      "For Tamil appellants the report applies KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC) to the appellant's profile and explains any evidence suggesting the risk categories should be read in a particular way.",
       "For Bangladesh, India, Nepal and Bhutan, where there is no current country guidance, the tribunal relies more heavily on the expert material in front of it. Reports for these countries set out their method in full so that each conclusion can be followed back to its sources.",
     ],
     faqs: [
@@ -56,10 +57,10 @@ export const caseTypes: CaseType[] = [
     title: "Sri Lankan Tamil Claims",
     metaTitle: "Sri Lanka Tamil Country Report | KK [2021] | South Asia Reports",
     metaDescription:
-      "Country condition reports for Sri Lankan Tamil asylum claims applying KK [2021] UKUT 00245: LTTE association, diaspora activity and risk on return.",
+      "Country condition reports for Sri Lankan Tamil asylum claims applying KK [2021] UKUT 130: LTTE association, diaspora activity and risk on return.",
     h1: "Country Reports for Sri Lankan Tamil Claims",
     content: [
-      "Every Sri Lankan Tamil report is organised around KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245. The report identifies which of the country guidance risk categories the appellant may fall within and gives the evidence for and against each.",
+      "Every Sri Lankan Tamil report is organised around KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC). The report identifies which of the country guidance risk categories the appellant may fall within and gives the evidence for and against each.",
       "The profiles most often in issue are actual or perceived LTTE links, prominent diaspora activism, people who have given evidence against the Sri Lankan state, and those whose UK activities may be known to the authorities. The report explains how the appellant's history maps onto these.",
       "The report also updates the tribunal on the current security situation for Tamils and records any developments since KK that bear on how the guidance should be applied.",
     ],

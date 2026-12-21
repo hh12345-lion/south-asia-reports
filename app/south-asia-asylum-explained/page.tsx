@@ -1,3 +1,4 @@
+// 2026-12-21: Sri Lanka country guidance citation corrected. Previously cited as "KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245"; the reported case is KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC), promulgated 27 May 2021.
 import Link from "next/link";
 import { PageShell } from "@/components/layout/PageShell";
 import { PageJsonLd } from "@/components/seo/PageJsonLd";
@@ -103,7 +104,7 @@ export default function SouthAsiaAsylumExplainedPage() {
 
         <h2 className="mt-10 font-display text-xl text-ink">Sri Lanka: Working Within KK [2021]</h2>
         <p className="mt-4 text-body leading-relaxed">
-          Tamil appeals are governed by KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245. A Sri Lanka report should
+          Tamil appeals are governed by KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC). A Sri Lanka report should
           take the risk categories in that decision, including LTTE links, prominent diaspora activism and giving
           evidence against the state, and show with evidence which of them apply to the appellant.
         </p>
