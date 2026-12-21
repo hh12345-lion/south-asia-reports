@@ -7,7 +7,8 @@ import { faqSchema, homepageGraph, websiteSchema } from "@/lib/schema";
 import { countries } from "@/data/countries";
 import { PRIMARY_CTA } from "@/lib/constants";
 import { createMetadata } from "@/lib/metadata";
-import deltaPlate from "@/public/images/almanac-plate-delta.webp";
+// Previously the hero used "@/public/images/almanac-plate-delta.webp" (an abstract survey plate).
+import deltaPlate from "@/public/images/hero-river-delta.webp";
 
 export const metadata = createMetadata({
   // Previous title: "South Asia Expert Reports | Country Condition Reports"
@@ -91,7 +92,7 @@ export default function HomePage() {
             <figure className="min-h-[220px] border-t border-rule bg-oat lg:border-l lg:border-t-0">
               <Image
                 src={deltaPlate}
-                alt="Abstract survey plate of Himalayan contours draining into the delta"
+                alt="Aerial view of a river delta meeting the ocean"
                 priority
                 sizes="(min-width: 1024px) 50vw, 100vw"
                 className="h-full w-full object-cover"
