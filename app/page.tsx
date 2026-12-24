@@ -22,7 +22,8 @@ export const metadata = createMetadata({
 const facts = [
   { term: "Forums", detail: "First-tier Tribunal (IAC) and Upper Tribunal" },
   { term: "Funding", detail: "LAA prior authority, or a fixed private fee" },
-  { term: "Duty", detail: "Practice Direction para 10 — duty is to the tribunal" },
+  // Replaced 23 Dec 2026: { term: "Duty", detail: "Practice Direction para 10 — duty is to the tribunal" },
+  { term: "Duty", detail: "Practice Direction, section 9 — duty is to the tribunal" },
 ];
 
 const canDo = [

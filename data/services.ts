@@ -32,7 +32,8 @@ export const services: Service[] = [
       "Bangladesh country condition expert reports for asylum appeals. BNP/Awami League politics, Hindu minorities, LGBTQ+ persecution, and post-August 2024 conditions.",
     content: [
       "Bangladesh country condition reports provide independent, tribunal-ready analysis for asylum appeals involving political persecution, religious minority risk, LGBTQ+ criminalisation, and journalist persecution.",
-      "Reports assess profile-specific risk against current official CPINs, district-level conditions, and the fundamental political transition following Sheikh Hasina's departure in August 2024. All reports comply with Immigration Tribunal Practice Direction paragraph 10.",
+      // Replaced 23 Dec 2026: "Reports assess profile-specific risk against current official CPINs, district-level conditions, and the fundamental political transition following Sheikh Hasina's departure in August 2024. All reports comply with Immigration Tribunal Practice Direction paragraph 10.",
+      "Reports assess profile-specific risk against current official CPINs, district-level conditions, and the fundamental political transition following Sheikh Hasina's departure in August 2024. Reports for the First-tier Tribunal comply with section 9 of its Practice Direction of 1 November 2024.",
     ],
     relatedHref: "/countries/bangladesh",
     methodology: [
@@ -290,7 +291,8 @@ export const services: Service[] = [
       "South Asia expert witness oral evidence at immigration tribunals. Practice Direction compliance, FTT and Upper Tribunal attendance, and cross-examination readiness.",
     content: [
       "In addition to written country condition reports, qualified South Asia experts can attend immigration tribunal hearings to give oral evidence, respond to cross-examination, and assist the tribunal with country conditions analysis.",
-      "Oral evidence requires Practice Direction paragraph 10 compliance, advance disclosure of the expert report, and preparation for cross-examination on methodology, sources, and conclusions. Experts attend as independent witnesses with a paramount duty to the tribunal.",
+      // Replaced 23 Dec 2026: "Oral evidence requires Practice Direction paragraph 10 compliance, advance disclosure of the expert report, and preparation for cross-examination on methodology, sources, and conclusions. Experts attend as independent witnesses with a paramount duty to the tribunal.",
+      "Oral evidence requires a report that meets section 9 of the First-tier Tribunal Practice Direction, advance disclosure of the expert report, and preparation for cross-examination on methodology, sources, and conclusions. Experts attend as independent witnesses with a paramount duty to the tribunal.",
     ],
     relatedHref: "/qualifications",
     methodology: [
@@ -307,7 +309,8 @@ export const services: Service[] = [
       {
         question: "What Practice Direction requirements apply to oral expert evidence?",
         answer:
-          "Immigration Tribunal Practice Direction paragraph 10 requires advance disclosure of the expert report, a statement of truth, qualifications, independence, and identification of sources. Experts must distinguish fact from opinion.",
+          // Replaced 23 Dec 2026: "Immigration Tribunal Practice Direction paragraph 10 requires advance disclosure of the expert report, a statement of truth, qualifications, independence, and identification of sources. Experts must distinguish fact from opinion.",
+          "Section 9 of the First-tier Tribunal Practice Direction of 1 November 2024 governs the written report the expert speaks to. It must give the expert's qualifications and sources, summarise the conclusions, and include a statement of duty to the tribunal and a statement of truth. The same duty applies when giving oral evidence, and experts must distinguish fact from opinion.",
       },
       {
         question: "Can the same expert provide both a written report and oral evidence?",
